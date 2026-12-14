@@ -59,7 +59,7 @@ answer is not posted.
 
 ## Use
 
-The bridge needs Go 1.26.8 or later to build, and fleet v2026.10.09.5 or
+The bridge needs Go 1.26.12 or later to build, and fleet v2026.10.09.5 or
 later: an older `fleet acp` can miss a cancel that `buzz-acp` sends right
 behind a prompt, and let that turn run on. With `~/bin` and `fleet` on
 `PATH`:
